@@ -1,0 +1,28 @@
+# AntiCreeperGrief configuration
+
+# Prevent creepers from breaking blocks when exploding
+prevent-creeper-block-damage: true
+
+# Keep creeper explosion damage and knockback to entities when block damage is prevented
+keep-creeper-entity-damage: true
+
+# Prevent endermen from picking up or placing blocks
+prevent-enderman-pickup: true
+
+# Prevent ghast fireballs from destroying or igniting blocks
+prevent-ghast-block-damage: true
+
+# Prevent withers and wither skulls from breaking blocks
+prevent-wither-block-damage: true
+
+# Prevent ravagers from breaking leaves and crops
+prevent-ravager-block-break: true
+
+# Prevent non-player mobs from trampling farmland
+prevent-farmland-trample-mobs: true
+
+# Prevent players from trampling farmland
+prevent-farmland-trample-players: false
+
+# Worlds where AntiCreeperGrief is disabled
+disabled-worlds: []

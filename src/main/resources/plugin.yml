@@ -1,0 +1,17 @@
+name: AntiCreeperGrief
+version: '${version}'
+main: io.github.hsdhdxhhx.anticreeper.AntiCreeperGriefPlugin
+api-version: '1.21'
+description: Granular mob griefing protection without disabling the mobGriefing gamerule.
+author: hsdhdxhhx
+
+commands:
+  anticreeper:
+    description: View protection status or reload configuration.
+    usage: /anticreeper <status|reload>
+    permission: anticreeper.admin
+
+permissions:
+  anticreeper.admin:
+    description: Allows viewing status and reloading AntiCreeperGrief configuration.
+    default: op
